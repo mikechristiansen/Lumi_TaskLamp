@@ -67,6 +67,10 @@ light:
     gamma_correct: 2.2
     default_transition_length: 300ms
     restore_mode: RESTORE_DEFAULT_OFF
+    on_turn_on:
+      - script.execute: lamp_auto_off
+    on_turn_off:
+      - script.stop: lamp_auto_off
 
   - platform: esp32_rmt_led_strip
     name: "Ambient"
@@ -102,7 +106,19 @@ binary_sensor:
         then:
           - light.toggle: ambient_light
 
-# Auto-off (new-version feature): turns lamp off after N minutes.
+# Auto-off: turns the lamp off N minutes after it is switched on (0 = disabled).
+# Runs on the lamp itself, so it still works if Home Assistant or the presence sensor is down.
+script:
+  - id: lamp_auto_off
+    mode: restart
+    then:
+      - if:
+          condition:
+            lambda: 'return id(auto_off_minutes).has_state() && id(auto_off_minutes).state > 0;'
+          then:
+            - delay: !lambda 'return (uint32_t) (id(auto_off_minutes).state * 60000.0f);'
+            - light.turn_off: lamp_light
+
 number:
   - platform: template
     name: "Auto-off minutes"
