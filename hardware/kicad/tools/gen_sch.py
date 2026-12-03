@@ -307,7 +307,7 @@ def build3():
          dnp=True, ref_pos=(397, 190), val_pos=(397, 222))
     add_text('8. 24 V INPUT MONITOR (GPIO0 ADC, 24 V -> 2.57 V)', 150, 165)
     part('R', 'Device:R', '100k', 160, 185, {1: 'VIN24', 2: 'VIN_MON'}, R0603, ref='R8', extra={'LCSC': 'C25803'})
-    part('R', 'Device:R', '12k', 185, 185, {1: 'VIN_MON', 2: 'GND'}, R0603, ref='R9')
+    part('R', 'Device:R', '10k', 185, 185, {1: 'VIN_MON', 2: 'GND'}, R0603, ref='R9')
     part('C', 'Device:C', '100nF', 210, 185, {1: 'VIN_MON', 2: 'GND'}, C0603, ref='C19')
     add_text('9. USB TEST PADS (native USB flash/recovery)', 150, 208)
     part('TP', 'Connector:TestPoint', 'USB_DM', 160, 222, {1: 'USB_DM'}, 'TestPoint:TestPoint_Pad_D1.5mm', ref='TP1')

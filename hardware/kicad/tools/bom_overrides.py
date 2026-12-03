@@ -24,7 +24,7 @@ for r in ('SW1', 'SW2', 'SW3'):    # one tact switch part for BOOT / RESET / K1 
     OV[r] = ('TS-1088-AR02016', 'C720477')
 for r in ('C1', 'C2', 'C10'):      # 24 V rail ceramics - JLC *basic* part (no extended fee)
     OV[r] = ('10uF 50V', 'C13585')    # CL31A106KBHNNNE X5R 1206
-OV['R9'] = ('12k', 'C22790')       # TBC - verify (0603 12k 1%)
+OV['R9'] = ('10k', 'C25804')       # 100k/10k divider = x11 (matches esphome multiply: 11.0)
 OV['C19'] = BASIC_100N
 OV['C3'] = ('100uF 35V', 'C5138965')   # RVT100UF35V167RV0082 6.3x5.4
 for r in ('C5', 'C6', 'C13'):

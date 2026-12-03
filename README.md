@@ -43,7 +43,7 @@ The full schematic is in [docs/schematic-lumi-control-v0.2.pdf](docs/schematic-l
 | `hardware/kicad/lumi-control/` | Control board (KiCad) |
 | `hardware/kicad/lumi-neopixel-strip/` | LED strip board (KiCad) |
 | `hardware/kicad/jlcpcb/` | Ready-to-order gerbers, BOM and placement files |
-| `hardware/kicad/digikey/` | Digikey BOM for hand assembly |
+| `hardware/bom/` | Bill of materials as CSV (also in `docs/bom.md`) |
 | `esphome/` | Firmware: `lumi-tasklamp.yaml` plus a secrets template |
 | `docs/` | Assembly guide, teardown, design notes |
 | `mechanical/` | STL models of the boards for case fit checks |
@@ -51,7 +51,7 @@ The full schematic is in [docs/schematic-lumi-control-v0.2.pdf](docs/schematic-l
 ## Build it
 
 1. **Order the boards:** upload `hardware/kicad/jlcpcb/control/lumi-control-gerbers.zip` and the strip zip to a PCB fab, bare boards, 2 layers, 1.6 mm.
-2. **Order the parts:** see `docs/hand-assembly-plan.md` and `hardware/kicad/digikey/`.
+2. **Order the parts:** see the [bill of materials](docs/bom.md). It lists specifications with suggested parts, so you can use whatever you can source.
 3. **Assemble:** follow the interactive **assembly guide**: open it at https://mikechristiansen.github.io/Lumi_TaskLamp/ , or open `docs/assembly-guide.html` in a browser. It builds the board in seven staged steps with a test after each. Solder paste and a hot plate work well. A pixel strip section covers the LED bar.
 4. **Flash:** connect a 3.3 V USB-serial adapter to header J4 (pin 1 = GND, then TX, RX, EN, BOOT, 3V3). Hold BOOT to GND and tap EN to enter download mode, then flash the firmware. Updates after that are over Wi-Fi.
 5. **Firmware:** copy `esphome/secrets.yaml.example` to `secrets.yaml`, fill in your Wi-Fi details and keys, then install `lumi-tasklamp.yaml` with ESPHome (the Home Assistant ESPHome Device Builder works fine).
@@ -63,7 +63,6 @@ Never connect the adapter's 3.3 V and the 24 V supply at the same time.
 Tested on a hand-built board: 24 V input, 5 V and 3.3 V rails, Wi-Fi, OTA, Bluetooth proxy, LED driver and dimming, and the WS2812B ambient strip.
 
 - **v0.1 and v0.2:** the first boards ordered are v0.1. This repository is v0.2, which moves the EN switch (SW1) clear of the rubber case button. The board silkscreen still reads v0.1.
-- **R9 value:** the BOM lists 12k for the 24 V monitor divider, but the test build used 10k, giving a x11 scale. The firmware assumes x11, so use 10k or change `multiply` in the YAML.
 - **Board temperature reads high:** the thermistor sits near the ESP32, so it reads several degrees above room temperature. Treat it as board temperature.
 - **J3 (NeoPixel header) is on the back layer,** so test-fit the strip before soldering it.
 - **SW1 and SW2 (EN and BOOT)** are not needed after flashing and are normally left off.

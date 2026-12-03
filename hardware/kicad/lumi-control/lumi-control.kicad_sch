@@ -16466,7 +16466,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "12k"
+		(property "Value" "10k"
 			(at 189.42 186.42 0)
 			(effects
 				(font
@@ -16485,7 +16485,7 @@
 			(hide yes)
 			)
 		)
-		(property "LCSC" "C22790"
+		(property "LCSC" "C25804"
 			(at 185.42 185.42 0)
 			(effects
 				(font

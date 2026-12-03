@@ -1,0 +1,5 @@
+Qty,Designators,Description,Package,Suggested part (MPN),Digi-Key PN,LCSC,Notes
+8,D1 to D8,"WS2812B RGB LED, 5 x 5 mm, 5 V",PLCC4 5050,WS2812B,,,"Pin 1 (VDD) at the chamfered corner. RGB only, GRB order."
+8,C3 to C10,"100 nF, 16 V or more",0805,Any,,,One next to each pixel.
+2,"C1, C2","22 uF, 10 V or more",0805,Any,,,
+1,J1,"1x5 pin header, 2.54 mm",through hole,Any,,,"5V, GND, DIN, GND, 5V."

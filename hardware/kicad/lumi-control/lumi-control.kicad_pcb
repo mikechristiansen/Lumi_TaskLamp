@@ -8865,7 +8865,7 @@
 				)
 			)
 		)
-		(property "Value" "12k"
+		(property "Value" "10k"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "7e77a4a8-2f24-493f-9b41-daa21340e199")
@@ -8910,7 +8910,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22790"
+		(property "LCSC" "C25804"
 			(at -0.5 10.5 0)
 			(layer "F.SilkS")
 			(hide yes)
