@@ -1,0 +1,202 @@
+(footprint "SW_SPST_TS-1088-AR02016"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "XUNPU TS-1088-AR02016 tact switch, 3.9 x 3.0 mm, 2.0 mm high, LCSC C720477 (land pattern from the EasyEDA/LCSC library)")
+	(tags "Tactile Switch")
+	(property "Reference" "REF**"
+		(at 0 -2.4 0)
+		(layer "F.SilkS")
+		(uuid "cafbc7e6-922f-4878-adc8-81d660ae9650")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SW_SPST_TS-1088-AR02016"
+		(at 0 2.4 0)
+		(layer "F.Fab")
+		(uuid "2727036c-edd3-47aa-bc19-0a247796f978")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "787674c9-3719-4298-a6f3-e2300e4cd57b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "923fff09-03c8-42e2-ae8c-de0a96e596e4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.4 -1.54)
+		(end 1.4 -1.54)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "777fe349-1553-498f-88d6-e3c988e97f47")
+	)
+	(fp_line
+		(start -1.4 1.54)
+		(end 1.4 1.54)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9cfeb406-a272-4080-ab08-3841d9de3cb9")
+	)
+	(fp_line
+		(start -3.05 -1.2)
+		(end -3.05 1.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "298c56c6-7977-4c10-baf3-11d25164f8a5")
+	)
+	(fp_line
+		(start -3.05 1.2)
+		(end 3.05 1.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "72578158-908e-4c28-b651-7733be37e6f5")
+	)
+	(fp_line
+		(start 3.05 1.2)
+		(end 3.05 -1.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "2694b03e-9755-42c8-b74c-1ab8334239ea")
+	)
+	(fp_line
+		(start 3.05 -1.2)
+		(end -3.05 -1.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "04ad6445-d68e-4e0f-bfcc-cc3a0b30d219")
+	)
+	(fp_line
+		(start -1.95 -1.5)
+		(end 1.95 -1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "fe27e052-8342-414e-aa03-9816d32bdfaf")
+	)
+	(fp_line
+		(start 1.95 -1.5)
+		(end 1.95 1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5184e58e-727a-4e20-b6e2-3f50d91daec9")
+	)
+	(fp_line
+		(start 1.95 1.5)
+		(end -1.95 1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "84c16446-667f-493c-bbf8-1e12a37b9e5a")
+	)
+	(fp_line
+		(start -1.95 1.5)
+		(end -1.95 -1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e5ba4fca-9bfe-4609-9d9e-2317b9ea2d24")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 0.9 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "5bb8cd46-021b-4952-9d46-f9d720563c90")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -2.4 0)
+		(layer "F.Fab")
+		(uuid "85bc49ea-9d9e-43f3-a40e-413290d49b6e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.18 0)
+		(size 1.23 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "be3c803c-04dc-475e-917d-c85b5c249620")
+	)
+	(pad "2" smd rect
+		(at 2.18 0)
+		(size 1.23 1.86)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "884f6877-e227-4789-b237-cefe07c62601")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/../libs/3rdparty/stand-in/sw_ts1088.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

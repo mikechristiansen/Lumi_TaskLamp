@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Espressif")(type "KiCad")(uri "${KIPRJMOD}/../libs/Espressif.kicad_sym")(options "")(descr "Espressif official (CC-BY-SA 4.0)"))
+  (lib (name "Lumi")(type "KiCad")(uri "${KIPRJMOD}/../libs/Lumi.kicad_sym")(options "")(descr "Project symbols"))
+)

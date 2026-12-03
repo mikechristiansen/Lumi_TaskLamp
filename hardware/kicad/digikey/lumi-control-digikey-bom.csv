@@ -1,0 +1,15 @@
+Quantity,Manufacturer Part Number,Manufacturer,Digi-Key Part Number,Customer Reference,Description
+1,ESP32-C6-WROOM-1-N4,Espressif Systems,1965-ESP32-C6-WROOM-1-N4CT-ND,U5,ESP32-C6 module 4MB
+1,AP63205WU-7,Diodes Incorporated,AP63205WU-7DICT-ND,U1,24V to 5V buck
+1,PT4115,UMW,,U3,LED driver SOT-89-5
+1,SN74AHCT1G125DBVR,Texas Instruments,,U4,Level shifter SOT-23-5
+1,SMBJ26A,Littelfuse,,D1,TVS 26V SMB
+1,SS34,Slkormicro,,D2,Schottky 3A 40V SMA
+1,MF-MSMF110/33X-2,Bourns,118-MF-MSMF110/33X-2CT-ND,F1,PTC 1.1A 33V 1812
+1,SRN4018-4R7M,Bourns,,L1,4.7uH inductor 4x4
+1,SRN6045TA-470M,Bourns,SRN6045TA-470MCT-ND,L2,47uH inductor 6x6x4.5
+1,RL1206FR-070R18L,Yageo,311-0.18LWCT-ND,R1,0.18R 1% 1206
+3,UMK316BBJ106ML-T,Taiyo Yuden,,C1 C2 C10,10uF 50V 1206
+1,EEE-FT1V101AP,Panasonic,PCE5016CT-ND,C3,100uF 35V electrolytic
+1,NT06104F3950B1F,Eaton,,TH1,NTC 10k B3950
+1,965,Pololu,,J1-J5 + strip header,1x40 male header 2.54mm

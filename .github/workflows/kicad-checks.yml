@@ -1,0 +1,48 @@
+name: KiCad checks
+
+on:
+  push:
+    paths: ["hardware/kicad/**", ".github/workflows/kicad-checks.yml"]
+  pull_request:
+    paths: ["hardware/kicad/**", ".github/workflows/kicad-checks.yml"]
+
+jobs:
+  erc-drc:
+    runs-on: ubuntu-latest
+    container: kicad/kicad:10.0   # same major version the project was saved with (10.0.x)
+    strategy:
+      fail-fast: false
+      matrix:
+        board:
+          - { name: lumi-control, dir: hardware/kicad/lumi-control }
+          - { name: lumi-neopixel-strip, dir: hardware/kicad/lumi-neopixel-strip }
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: ERC (schematic)
+        run: |
+          kicad-cli sch erc --severity-error --exit-code-violations \
+            -o erc-${{ matrix.board.name }}.rpt \
+            ${{ matrix.board.dir }}/${{ matrix.board.name }}.kicad_sch
+
+      - name: DRC (PCB, errors only; silkscreen warnings are tolerated)
+        run: |
+          kicad-cli pcb drc --severity-error --exit-code-violations \
+            -o drc-${{ matrix.board.name }}.rpt \
+            ${{ matrix.board.dir }}/${{ matrix.board.name }}.kicad_pcb
+
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reports-${{ matrix.board.name }}
+          path: "*.rpt"
+
+  no-secrets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fail if a real secrets file or vendor dump is tracked
+        run: |
+          bad=$(git ls-files | grep -E '(^|/)secrets\.yaml$|^firmware-dump/' || true)
+          if [ -n "$bad" ]; then echo "Tracked files that must not be committed:"; echo "$bad"; exit 1; fi

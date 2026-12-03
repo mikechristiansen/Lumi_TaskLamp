@@ -1,0 +1,6370 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "66bb0ad0-c4aa-4250-8561-abba163a195f")
+	(paper "A3")
+	(title_block
+		(title "Lumi Task Lamp - NeoPixel ambient strip")
+		(date "2026-11-15")
+		(rev "0.1")
+		(company "")
+	)
+	(lib_symbols
+	(symbol "Connector_Generic:Conn_01x05"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x05"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x05, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x05_1_1"
+				(rectangle
+					(start -1.27 6.35)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	(symbol "power:+5V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+5V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+5V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	(symbol "LED:WS2812B"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 5.08 5.715 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right bottom)
+				)
+			)
+			(property "Value" "WS2812B"
+				(at 1.27 -5.715 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+				(at 1.27 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
+				(at 2.54 -9.525 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Description" "RGB LED with integrated controller"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "RGB LED NeoPixel addressable"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "LED*WS2812*PLCC*5.0x5.0mm*P3.2mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "WS2812B_0_0"
+				(text "RGB"
+					(at 2.286 -4.191 0)
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+			)
+			(symbol "WS2812B_0_1"
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 1.778 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -3.556) (xy 1.778 -3.556)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 -1.524) (xy 1.27 -2.54) (xy 1.27 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 -2.54) (xy 1.27 -3.556) (xy 1.27 -3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.683 -1.016) (xy 3.683 -3.556) (xy 3.683 -4.064)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.699 -1.524) (xy 2.667 -1.524) (xy 3.683 -3.556) (xy 4.699 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.699 -3.556) (xy 2.667 -3.556)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 5.08 5.08)
+					(end -5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "WS2812B_1_1"
+				(pin power_in line
+					(at 0 7.62 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "DOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "DIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(wire
+		(pts
+			(xy 45.72 73.66) (xy 40.64 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08cef2f7-f6a0-439a-90a3-35b4a5d3a59b")
+	)
+	(wire
+		(pts
+			(xy 40.64 73.66) (xy 45.72 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24ad94f3-94b3-40db-b205-936895f1f691")
+	)
+	(wire
+		(pts
+			(xy 45.72 76.2) (xy 40.64 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee43cef5-b8f8-4700-ae20-508dc1d59a40")
+	)
+	(wire
+		(pts
+			(xy 40.64 76.2) (xy 45.72 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18368994-6669-489d-92cf-334a4d3b06f9")
+	)
+	(wire
+		(pts
+			(xy 45.72 78.74) (xy 40.64 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20cb19eb-df65-4df7-a434-699f4f9d2f7a")
+	)
+	(wire
+		(pts
+			(xy 45.72 81.28) (xy 40.64 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9565aad4-7bce-491d-87d9-11955320b5eb")
+	)
+	(wire
+		(pts
+			(xy 45.72 83.82) (xy 40.64 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f6b8d13-4de1-4963-9f4e-44bb18b1207f")
+	)
+	(wire
+		(pts
+			(xy 88.9 74.93) (xy 88.9 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acc5bbd9-4374-40b2-8c1a-0191e3f73b81")
+	)
+	(wire
+		(pts
+			(xy 88.9 82.55) (xy 88.9 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2cc1ff30-8f06-403b-b1e5-713f739f357b")
+	)
+	(wire
+		(pts
+			(xy 109.22 74.93) (xy 109.22 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4dc5c27c-cb6d-4954-8880-fa02b3d30d34")
+	)
+	(wire
+		(pts
+			(xy 109.22 82.55) (xy 109.22 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "799225c8-6e38-41c7-9310-ba4f07d0f628")
+	)
+	(wire
+		(pts
+			(xy 60.96 142.24) (xy 60.96 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb0f70dc-6963-4080-ae72-f1b3492a08db")
+	)
+	(wire
+		(pts
+			(xy 68.58 149.86) (xy 73.66 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ee2382f7-c0a2-41bb-98f4-37b0a81f70d7")
+	)
+	(wire
+		(pts
+			(xy 60.96 157.48) (xy 60.96 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2298556e-a4a8-4ec5-bd64-a702bb7f4310")
+	)
+	(wire
+		(pts
+			(xy 53.34 149.86) (xy 48.26 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "373bbb0a-f44e-4f28-a866-72623a109e4e")
+	)
+	(wire
+		(pts
+			(xy 83.82 146.05) (xy 83.82 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6b5cf08-7eba-48cc-adaf-12b7d0f20fce")
+	)
+	(wire
+		(pts
+			(xy 83.82 153.67) (xy 83.82 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad326449-0244-412c-adc9-c362528270ea")
+	)
+	(wire
+		(pts
+			(xy 129.54 142.24) (xy 129.54 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49bd6836-a7e3-46d7-8a38-670a5c9031ea")
+	)
+	(wire
+		(pts
+			(xy 137.16 149.86) (xy 142.24 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe0cd7a4-f6cf-4404-97c8-2e85672e91ee")
+	)
+	(wire
+		(pts
+			(xy 129.54 157.48) (xy 129.54 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f764ee3-25c8-4ff5-805c-aabd6e4df24f")
+	)
+	(wire
+		(pts
+			(xy 121.92 149.86) (xy 116.84 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3250918-83e5-42eb-a9e8-fc5e2d3a2f3d")
+	)
+	(wire
+		(pts
+			(xy 154.94 146.05) (xy 154.94 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cacf655-e0ba-4cd3-8097-93a8389d6c88")
+	)
+	(wire
+		(pts
+			(xy 154.94 153.67) (xy 154.94 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d582fa3-4b07-4a6a-9b86-41ba7d8aad25")
+	)
+	(wire
+		(pts
+			(xy 200.66 142.24) (xy 200.66 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9672f113-1929-487b-8471-234a319f7dd9")
+	)
+	(wire
+		(pts
+			(xy 208.28 149.86) (xy 213.36 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5b71210-1cd5-42ba-a606-2c627671226c")
+	)
+	(wire
+		(pts
+			(xy 200.66 157.48) (xy 200.66 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12b1b4a8-ca9d-4e85-83a7-110105288bf6")
+	)
+	(wire
+		(pts
+			(xy 193.04 149.86) (xy 187.96 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa9a6a32-a0b0-44b7-b5e5-aedfcd7993b0")
+	)
+	(wire
+		(pts
+			(xy 226.06 146.05) (xy 226.06 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20f5d7e4-2a11-439d-bad0-56c17c1deeaa")
+	)
+	(wire
+		(pts
+			(xy 226.06 153.67) (xy 226.06 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3485d185-9345-4c33-adbe-9ad738f29e16")
+	)
+	(wire
+		(pts
+			(xy 269.24 142.24) (xy 269.24 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5ee6eb99-1765-43f4-9cb6-11856df1ebcb")
+	)
+	(wire
+		(pts
+			(xy 276.86 149.86) (xy 281.94 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae7ff2b1-602e-4265-a6f6-b66facc4f030")
+	)
+	(wire
+		(pts
+			(xy 269.24 157.48) (xy 269.24 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "26042737-5b5c-471b-a0b2-6a31773be785")
+	)
+	(wire
+		(pts
+			(xy 261.62 149.86) (xy 256.54 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5df0f70d-aeff-41f5-b3b1-2c86cb0371f9")
+	)
+	(wire
+		(pts
+			(xy 294.64 146.05) (xy 294.64 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "95916e84-53ae-454c-b3ad-5e0f6bfbcdee")
+	)
+	(wire
+		(pts
+			(xy 294.64 153.67) (xy 294.64 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "842183f7-525b-4ef7-a5d9-f1a2bd64d4fc")
+	)
+	(wire
+		(pts
+			(xy 60.96 213.36) (xy 60.96 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "154140a7-6495-4a43-8868-61fd3b61d492")
+	)
+	(wire
+		(pts
+			(xy 68.58 220.98) (xy 73.66 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e2aa08f-122d-438f-814e-1077346c4c51")
+	)
+	(wire
+		(pts
+			(xy 60.96 228.6) (xy 60.96 233.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74faf4cd-276f-4313-b818-7466c736ff4b")
+	)
+	(wire
+		(pts
+			(xy 53.34 220.98) (xy 48.26 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f2c490a-f205-4036-af40-a92c2f3aec10")
+	)
+	(wire
+		(pts
+			(xy 83.82 217.17) (xy 83.82 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a46ce59d-f015-4013-b179-3cb7cd678563")
+	)
+	(wire
+		(pts
+			(xy 83.82 224.79) (xy 83.82 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ee5d774-d21c-466d-af78-7aad0a90175b")
+	)
+	(wire
+		(pts
+			(xy 129.54 213.36) (xy 129.54 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88706b54-5cce-4054-8df2-9797621036ce")
+	)
+	(wire
+		(pts
+			(xy 137.16 220.98) (xy 142.24 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f9445e3-b843-416d-bece-836a25760885")
+	)
+	(wire
+		(pts
+			(xy 129.54 228.6) (xy 129.54 233.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1a92df9-782d-4ca8-9586-4ea43053247c")
+	)
+	(wire
+		(pts
+			(xy 121.92 220.98) (xy 116.84 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c37f85d-c824-4d6e-8f31-df8d139840c1")
+	)
+	(wire
+		(pts
+			(xy 154.94 217.17) (xy 154.94 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "379589b3-f081-4798-87d7-b3c1a134678b")
+	)
+	(wire
+		(pts
+			(xy 154.94 224.79) (xy 154.94 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bc2cede-058f-4a1e-be15-1fa0bcfdc4f7")
+	)
+	(wire
+		(pts
+			(xy 200.66 213.36) (xy 200.66 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af90e10b-5917-4191-8408-49f07ebe6671")
+	)
+	(wire
+		(pts
+			(xy 208.28 220.98) (xy 213.36 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b620361-bbbc-4cb4-aa3d-ff491121f994")
+	)
+	(wire
+		(pts
+			(xy 200.66 228.6) (xy 200.66 233.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b789a43-2116-4ecf-b31b-1402e78c54ef")
+	)
+	(wire
+		(pts
+			(xy 193.04 220.98) (xy 187.96 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9650558-c73e-4ca3-aad2-5198f64cf1b7")
+	)
+	(wire
+		(pts
+			(xy 226.06 217.17) (xy 226.06 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbad1df7-d19c-4fe6-ba76-904585cf335a")
+	)
+	(wire
+		(pts
+			(xy 226.06 224.79) (xy 226.06 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5afecdd-8115-4d6d-bfaa-6026c3e84054")
+	)
+	(wire
+		(pts
+			(xy 269.24 213.36) (xy 269.24 208.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4c1ff05-4f62-42e1-9e66-d2dad8e1b52c")
+	)
+	(wire
+		(pts
+			(xy 269.24 228.6) (xy 269.24 233.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c23a493-0180-4833-ac0e-a3d0a33c9b2b")
+	)
+	(wire
+		(pts
+			(xy 261.62 220.98) (xy 256.54 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1e2cb72-6bed-4bad-8cd8-d9ffbee44caf")
+	)
+	(wire
+		(pts
+			(xy 294.64 217.17) (xy 294.64 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "acd4edd9-cace-401d-897b-00d261707f09")
+	)
+	(wire
+		(pts
+			(xy 294.64 224.79) (xy 294.64 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce6d548c-f009-4752-8eba-4f6ed18a7562")
+	)
+	(label "NP_DIN"
+		(at 40.64 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7e2ef9d2-a4ff-4b16-a58f-ceb0b4dea651")
+	)
+	(label "NP_1"
+		(at 73.66 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "366e09c0-56b4-4031-b28d-e9073fb950fc")
+	)
+	(label "NP_DIN"
+		(at 48.26 149.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "dc4458d6-bf88-43c4-889a-333619873236")
+	)
+	(label "NP_2"
+		(at 142.24 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9fd1b209-36d4-4ba0-a382-8d42a6769948")
+	)
+	(label "NP_1"
+		(at 116.84 149.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "07b8eed3-7a51-467d-9de0-90d08bd64900")
+	)
+	(label "NP_3"
+		(at 213.36 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7ab56a61-5b8b-43d5-99ae-3142c0c10bab")
+	)
+	(label "NP_2"
+		(at 187.96 149.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "096d703c-117b-4e22-8e23-f1560aa522f2")
+	)
+	(label "NP_4"
+		(at 281.94 149.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3cd87f64-2b9d-4b8e-80e6-e598e6b3fbb5")
+	)
+	(label "NP_3"
+		(at 256.54 149.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "982c83ec-22ba-4d41-af46-48cb4d20770b")
+	)
+	(label "NP_5"
+		(at 73.66 220.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1a44d428-8369-4dfa-a00a-a48442e18402")
+	)
+	(label "NP_4"
+		(at 48.26 220.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e139a64a-465b-4661-8bf9-b9704f7d0752")
+	)
+	(label "NP_6"
+		(at 142.24 220.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b2cd4521-ad91-4faf-96e5-fc052a3f8422")
+	)
+	(label "NP_5"
+		(at 116.84 220.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "894a476e-e807-4847-a084-d8857c1a8c3c")
+	)
+	(label "NP_7"
+		(at 213.36 220.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d9ced7c1-8e7f-4ecf-b329-09ecd03f72e0")
+	)
+	(label "NP_6"
+		(at 187.96 220.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3fd9b4e7-0059-4fde-bd64-715c4bd42b81")
+	)
+	(label "NP_7"
+		(at 256.54 220.98 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b350bf12-a34b-4679-a1f5-986e4fac0a00")
+	)
+	(no_connect
+		(at 276.86 220.98)
+		(uuid "e1473a25-197f-46eb-92e0-123011b1506a")
+	)
+	(text "NEOPIXEL AMBIENT STRIP - WS2812B, 5 V"
+		(exclude_from_sim no)
+		(at 25 25 0)
+		(effects
+			(font
+				(size 3.0 3.0)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "0e681941-b300-47f1-8de7-167aa0d12e35")
+	)
+	(text "Header: 5V - GND - DIN - GND - 5V (matches control board J3). Pixel chain DIN -> DOUT."
+		(exclude_from_sim no)
+		(at 25 33 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "7fa9736b-8f55-4ded-8ef2-554f265344fc")
+	)
+	(text "1. INPUT / BULK"
+		(exclude_from_sim no)
+		(at 25 50 0)
+		(effects
+			(font
+				(size 2.0 2.0)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "15c636bc-6530-4001-ba9b-4e7195636777")
+	)
+	(text "2. PIXELS (8 x WS2812B)"
+		(exclude_from_sim no)
+		(at 25 115 0)
+		(effects
+			(font
+				(size 2.0 2.0)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "9c2c47fd-c9af-4eea-938f-58a5a63a39a5")
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x05")
+		(at 50.8 78.74 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "818218ba-2ffa-4120-ba4b-427e314902ca")
+		(property "Reference" "J1"
+			(at 52 66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "NEOPIXEL 1x5"
+			(at 52 96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
+			(at 50.8 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 50.8 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 50.8 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Note" "5V-GND-DIN-GND-5V, matches control board J3"
+			(at 50.8 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "073c3226-9365-4212-bf61-2f2989b984d8")
+		)
+		(pin "2"
+			(uuid "d52d91bb-8792-4421-8ced-3da893ece4dc")
+		)
+		(pin "3"
+			(uuid "e55ad498-caed-46f1-a3ed-f9c415df5888")
+		)
+		(pin "4"
+			(uuid "3849c82c-cd5a-484a-8afa-4ec335ace736")
+		)
+		(pin "5"
+			(uuid "26a60131-ee77-48e7-a673-cf148ec0cbbb")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 40.64 73.66 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "a5400b5e-7d08-40b6-a394-3356d811a4bf")
+		(property "Reference" "#PWR001"
+			(at 42.14 70.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 44.64 74.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 40.64 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 40.64 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4ed3a826-2063-4a51-bba6-ce23ad14909b")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR001")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 45.72 73.66 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "b8686f05-5ee2-4bd9-bb59-89f980781530")
+		(property "Reference" "#FLG002"
+			(at 47.22 69.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 49.72 74.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 45.72 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 45.72 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 45.72 73.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "96c65c22-e305-4437-8182-220bbd804472")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#FLG002")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 40.64 76.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "7c966f54-c02e-4d59-b516-f48408cebc0e")
+		(property "Reference" "#PWR003"
+			(at 42.14 79.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 44.64 77.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 40.64 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 40.64 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "dfde8301-3401-416b-95ee-f674234bc699")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR003")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 45.72 76.2 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "3f432d97-8545-4a7e-ae3f-4ed4ed75eacb")
+		(property "Reference" "#FLG004"
+			(at 47.22 72.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 49.72 77.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 45.72 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 45.72 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 45.72 76.2 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f720b99c-bc96-43c0-8e03-9ec99606c299")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#FLG004")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 40.64 81.28 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "7825ed52-a081-4cdb-9eda-f4f1e2bfcb59")
+		(property "Reference" "#PWR005"
+			(at 42.14 84.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 44.64 82.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 40.64 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 40.64 81.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7e6624dd-03f9-4b70-bbd0-4a3ef71b6a05")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR005")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 40.64 83.82 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "34ce60cc-16e0-4437-a2d5-253f39162341")
+		(property "Reference" "#PWR006"
+			(at 42.14 80.32 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 44.64 84.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 40.64 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 40.64 83.82 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6f4bf3e5-141c-4b8c-b803-19254dbaec96")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR006")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 88.9 78.74 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e568f0f0-0940-4d5a-8951-d1d8f1217778")
+		(property "Reference" "C1"
+			(at 92.9 76.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22uF 10V"
+			(at 92.9 79.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 88.9 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 88.9 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 88.9 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Note" "bulk cap at the strip input (back side, beside the header)"
+			(at 88.9 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "991ab620-2476-4183-866f-a870fadccc8f")
+		)
+		(pin "2"
+			(uuid "4c18c0c1-6506-4e10-8f18-dfe455cfa17f")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 88.9 69.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "9684546b-9b32-4e7e-ba8b-c96fbb7d5d5e")
+		(property "Reference" "#PWR007"
+			(at 90.4 66.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 92.9 70.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 88.9 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 88.9 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 88.9 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fe66aec6-b88e-4cb4-9b42-ff66397f78b3")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR007")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 88.9 87.63 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "ed07c95e-0fb3-477a-b85f-41640822c2b5")
+		(property "Reference" "#PWR008"
+			(at 90.4 91.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 92.9 88.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 88.9 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 88.9 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 88.9 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5d6efcf5-ed47-4dfc-8a1e-06a5b865409d")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR008")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 109.22 78.74 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "47494b18-0c28-4d6b-8e75-e4568723afeb")
+		(property "Reference" "C2"
+			(at 113.22 76.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22uF 10V"
+			(at 113.22 79.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 109.22 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 109.22 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 109.22 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Note" "bulk cap at the strip input (back side, beside the header)"
+			(at 109.22 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6c875a6b-0353-4c0b-b700-c52e119cb57e")
+		)
+		(pin "2"
+			(uuid "7469f1ae-fc34-4822-b097-f6a597b27289")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 109.22 69.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "150ddb27-cf34-49ce-b320-dcd6906d0d80")
+		(property "Reference" "#PWR009"
+			(at 110.72 66.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 113.22 70.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 109.22 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 109.22 69.85 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ea5e6806-9f06-46f6-984e-2fb36ea2dfa5")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR009")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 109.22 87.63 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "7089ad66-36cd-4c59-8459-74a832182806")
+		(property "Reference" "#PWR010"
+			(at 110.72 91.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 113.22 88.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 109.22 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 109.22 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 109.22 87.63 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f1f34e61-1746-4a59-9b23-3d84801e1855")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR010")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 60.96 149.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "14fa516a-5457-42ae-875c-47d2d9d90d86")
+		(property "Reference" "D1"
+			(at 66 136 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 66 139 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 60.96 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 60.96 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Note" "WS2812B-style pinout; verify"
+			(at 60.96 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c09ead8f-1742-4d92-b28e-a81f9b5375a6")
+		)
+		(pin "2"
+			(uuid "67750240-503c-41e4-a532-7f7d7f29dd5f")
+		)
+		(pin "3"
+			(uuid "440c7558-f17b-4048-b658-7fa6d96717cd")
+		)
+		(pin "4"
+			(uuid "ee875e31-3f1e-46b1-b147-3d210b28f85f")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 60.96 137.16 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "cf573f43-9e9f-4740-a889-f82687c1236b")
+		(property "Reference" "#PWR011"
+			(at 62.46 133.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 64.96 138.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 60.96 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "89a5e806-35c1-48e4-a21c-28efbc773889")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 60.96 162.56 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "9e1d3352-d981-4d52-a77e-2b7fe7da84e6")
+		(property "Reference" "#PWR012"
+			(at 62.46 166.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 64.96 163.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 60.96 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c91a8176-c59a-4455-8d62-4922b0fa58f7")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 83.82 149.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ce4b66be-46f9-4111-b8e4-df06fd731fff")
+		(property "Reference" "C3"
+			(at 87.82 147.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 87.82 150.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 83.82 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 83.82 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "325ea646-be52-4f36-8318-dcfa7bd27119")
+		)
+		(pin "2"
+			(uuid "a9e56ed0-57e4-471e-9087-7ce16e93beb7")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 83.82 140.97 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "42ff320e-db46-4d0a-a073-3c766bd91d81")
+		(property "Reference" "#PWR013"
+			(at 85.32 137.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 87.82 141.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 83.82 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fed9130e-ce34-439c-a016-864566a880f5")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 83.82 158.75 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "96754926-9331-468d-b258-02f6d8ff2a43")
+		(property "Reference" "#PWR014"
+			(at 85.32 162.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 87.82 159.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 83.82 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4bf9a836-5147-46d8-bb56-b9ab680d00cc")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 129.54 149.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c347db39-0f20-4423-90a5-33f27ee36ea6")
+		(property "Reference" "D2"
+			(at 136 136 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 136 139 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 129.54 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 129.54 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 129.54 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Note" "WS2812B-style pinout; verify"
+			(at 129.54 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "e7ab71b5-193f-4cf0-bbc3-39f09c54d342")
+		)
+		(pin "2"
+			(uuid "0dde8b75-f579-45b2-a929-80ab7c5f1886")
+		)
+		(pin "3"
+			(uuid "a2f98954-88cf-4ee7-a249-943be101440e")
+		)
+		(pin "4"
+			(uuid "a797dc41-2a3c-4f1c-ab62-8ab03b9cc920")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 129.54 137.16 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "e30fc69c-00d6-4347-833c-561a51d5fde2")
+		(property "Reference" "#PWR015"
+			(at 131.04 133.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 133.54 138.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 129.54 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 129.54 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1695bb3c-34da-4521-958c-60add93f6f8a")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR015")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 129.54 162.56 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "39be8f10-1554-4675-8440-037825794c92")
+		(property "Reference" "#PWR016"
+			(at 131.04 166.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 133.54 163.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 129.54 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 129.54 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8eeb5207-1f7f-4297-8201-fafef21f547c")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR016")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 154.94 149.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ba51e3df-851f-4b74-9dba-b06e3a06d296")
+		(property "Reference" "C4"
+			(at 158.94 147.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 158.94 150.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 154.94 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 154.94 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 154.94 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4528bfd0-9a65-4e88-bbbe-55d33e77204f")
+		)
+		(pin "2"
+			(uuid "fefdaf8d-13dc-45f8-8522-1525e3e4ab1c")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 154.94 140.97 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "d4982250-da95-4b9e-b6ce-2d0114d713c8")
+		(property "Reference" "#PWR017"
+			(at 156.44 137.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 158.94 141.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 154.94 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 154.94 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 154.94 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7e3c04e0-79f1-4cbe-b0af-9e93d5e93ac2")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 154.94 158.75 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "fde36e3b-ccd9-4ef4-a618-59b8fb602e6c")
+		(property "Reference" "#PWR018"
+			(at 156.44 162.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 158.94 159.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 154.94 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 154.94 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 154.94 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3a8b43b7-d53c-4936-a410-42bad3a6536f")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 200.66 149.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "37767868-1fb9-429d-ae4e-7855852d2b19")
+		(property "Reference" "D3"
+			(at 206 136 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 206 139 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 200.66 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 200.66 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 200.66 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Note" "WS2812B-style pinout; verify"
+			(at 200.66 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "db2f3cf3-de71-407e-b07e-eb655752c104")
+		)
+		(pin "2"
+			(uuid "7881b4a7-ca47-4b5d-b3c8-2134460ee473")
+		)
+		(pin "3"
+			(uuid "092c676d-26eb-4c18-bb93-2e76b66d65d6")
+		)
+		(pin "4"
+			(uuid "c9817681-8dd4-4293-b687-0b4ad4599ef3")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 200.66 137.16 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "2577ec80-f095-496b-a22f-ae1d4674213b")
+		(property "Reference" "#PWR019"
+			(at 202.16 133.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 204.66 138.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 200.66 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 200.66 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "34f03c58-1a6d-4d10-a6dc-e028c027b1f8")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 200.66 162.56 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "c99cdcf6-8af4-483a-9272-54fa170f21e2")
+		(property "Reference" "#PWR020"
+			(at 202.16 166.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 204.66 163.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 200.66 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 200.66 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bf279311-fa45-4ae9-a5ca-4c8b05e9a9a3")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 226.06 149.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d5227b6b-aef8-4c6f-9acd-c12186df560f")
+		(property "Reference" "C5"
+			(at 230.06 147.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 230.06 150.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 226.06 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 226.06 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a67802ee-1b53-4eee-aee3-386febed5be4")
+		)
+		(pin "2"
+			(uuid "3cf333ea-49db-4599-b0d1-34add8caf599")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 226.06 140.97 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "a7f46a57-75ed-44bd-9dda-3ae8d20a3ad8")
+		(property "Reference" "#PWR021"
+			(at 227.56 137.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 230.06 141.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 226.06 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "751e210e-c954-4fe5-a2dd-5b27b8fb75b6")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR021")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 226.06 158.75 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "2474037e-ba10-41a0-bf49-5eb75ef73869")
+		(property "Reference" "#PWR022"
+			(at 227.56 162.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 230.06 159.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 226.06 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "39d9d32d-6bc7-45a0-aeac-93bda3744607")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 269.24 149.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2c81ce14-8ac5-4d61-a39b-bf5a5623fac9")
+		(property "Reference" "D4"
+			(at 276 136 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 276 139 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 269.24 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 269.24 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 269.24 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Note" "WS2812B-style pinout; verify"
+			(at 269.24 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "cbe83862-2e16-49db-8af3-e1aa418d6529")
+		)
+		(pin "2"
+			(uuid "86241b9c-7f94-4a7e-9724-6da88f34e876")
+		)
+		(pin "3"
+			(uuid "5a08335d-339f-42f2-80ad-eb6aeaaa19c6")
+		)
+		(pin "4"
+			(uuid "17f25068-f851-4b89-b062-60cc86571b45")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 269.24 137.16 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "d14d2d41-4de3-410f-b02e-31554641afa8")
+		(property "Reference" "#PWR023"
+			(at 270.74 133.66 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 273.24 138.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 269.24 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 269.24 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 269.24 137.16 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7c19fe11-f517-4a05-95b9-32b16f4e6084")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR023")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 269.24 162.56 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "0d08b315-8ac3-48e7-af3f-4fb1eb13a767")
+		(property "Reference" "#PWR024"
+			(at 270.74 166.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 273.24 163.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 269.24 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 269.24 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 269.24 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3a8ea852-60fc-4e8d-9f29-251022563b02")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR024")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 294.64 149.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ae5ce3c0-c907-4d72-9686-86667f28b962")
+		(property "Reference" "C6"
+			(at 298.64 147.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 298.64 150.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 294.64 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 294.64 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 294.64 149.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b4abb501-7015-45ed-a1b5-1478de82b52a")
+		)
+		(pin "2"
+			(uuid "7e4f396a-6295-415c-a3f7-bba0c75a1c5b")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 294.64 140.97 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "e21e62a1-fb21-467b-98dd-1d0d1ff3d0f8")
+		(property "Reference" "#PWR025"
+			(at 296.14 137.47 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 298.64 141.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 294.64 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 294.64 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 294.64 140.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "b5db2381-1242-42bc-be9f-1838d648676a")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR025")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 294.64 158.75 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "6854cf84-d1c4-48a3-9abc-50503be61065")
+		(property "Reference" "#PWR026"
+			(at 296.14 162.25 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 298.64 159.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 294.64 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 294.64 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 294.64 158.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a00ffd30-30ad-41c0-a536-07ec1cef13b0")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 60.96 220.98 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "aa4151c9-96de-4a88-b04e-b4b815c0306b")
+		(property "Reference" "D5"
+			(at 66 206 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 66 209 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 60.96 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 60.96 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Note" "WS2812B-style pinout; verify"
+			(at 60.96 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d8b0c5d2-0b64-4985-9f39-acdd9a760602")
+		)
+		(pin "2"
+			(uuid "12104c07-fa5b-429f-81bf-f59e82671643")
+		)
+		(pin "3"
+			(uuid "81f17934-8703-444e-a5d5-1cd3ba14dc4d")
+		)
+		(pin "4"
+			(uuid "bc06e62b-b660-4298-b940-78cf1fee84f1")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 60.96 208.28 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "107339f3-1dcc-45bd-ab87-7660f4b46980")
+		(property "Reference" "#PWR027"
+			(at 62.46 204.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 64.96 209.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 208.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 60.96 208.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 208.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "1469e4ed-64df-493c-8514-95d821fc9bc3")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR027")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 60.96 233.68 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "c0102807-da39-420f-b7a4-83990f609b7e")
+		(property "Reference" "#PWR028"
+			(at 62.46 237.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 64.96 234.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 60.96 233.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 60.96 233.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 60.96 233.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f6e096d9-146f-49f4-af27-c3ff52dc9b91")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 83.82 220.98 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "44063718-5e14-4481-8de0-b341cd67ca9d")
+		(property "Reference" "C7"
+			(at 87.82 218.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 87.82 221.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 83.82 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 83.82 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "17bbef1c-f1bf-448c-a182-cf342bda0fde")
+		)
+		(pin "2"
+			(uuid "411b8822-c96b-4756-9f1a-d00bff210b0e")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 83.82 212.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "f87b2137-a948-481b-881a-7167a420f8f1")
+		(property "Reference" "#PWR029"
+			(at 85.32 208.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 87.82 213.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 83.82 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7bade39b-d867-4a1e-9c1e-3149240923e9")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 83.82 229.87 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "b972d331-ffae-4363-8f26-3a907bbf75ea")
+		(property "Reference" "#PWR030"
+			(at 85.32 233.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 87.82 230.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 83.82 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 83.82 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 83.82 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0b92f0c2-a2ee-4b55-ab82-c9cdf15ec9cf")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 129.54 220.98 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "603662f2-2bc5-4fc0-bea5-732865e5d8fc")
+		(property "Reference" "D6"
+			(at 136 206 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 136 209 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 129.54 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 129.54 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 129.54 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Note" "WS2812B-style pinout; verify"
+			(at 129.54 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "994cc0a9-079d-43a0-a977-aa8e9d0bbb92")
+		)
+		(pin "2"
+			(uuid "7604af50-f487-45a4-88c7-984b7268bd11")
+		)
+		(pin "3"
+			(uuid "2e66fd99-7642-48db-b539-67aeabe82e4c")
+		)
+		(pin "4"
+			(uuid "83f20985-b01f-43ed-9945-0b6c0ea8950f")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 129.54 208.28 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "9082764d-21aa-47dc-a3a5-1a1d6b1c8220")
+		(property "Reference" "#PWR031"
+			(at 131.04 204.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 133.54 209.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 208.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 129.54 208.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 129.54 208.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "62a1d797-c22c-405a-b345-4e3ed4fb80ee")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 129.54 233.68 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "0e0deb31-4715-4d1e-bcce-e1293767e1d0")
+		(property "Reference" "#PWR032"
+			(at 131.04 237.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 133.54 234.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 129.54 233.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 129.54 233.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 129.54 233.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4622bd11-3d15-49dc-b2ad-82a59d2ee0ee")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR032")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 154.94 220.98 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "52b2554b-1356-4277-a7a4-8c2fff2182e5")
+		(property "Reference" "C8"
+			(at 158.94 218.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 158.94 221.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 154.94 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 154.94 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 154.94 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9c30fad5-ebd0-4a60-ae96-5273f3681877")
+		)
+		(pin "2"
+			(uuid "528a0c76-21fd-45a3-96e9-6bfdd3325de6")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 154.94 212.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "5d92da39-770e-4f16-a27a-8f550606510d")
+		(property "Reference" "#PWR033"
+			(at 156.44 208.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 158.94 213.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 154.94 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 154.94 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 154.94 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "dddc7d69-2fd1-4c8b-bda9-c2bb6988e425")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR033")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 154.94 229.87 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "33582934-f91d-4524-8dc2-96925f79f875")
+		(property "Reference" "#PWR034"
+			(at 156.44 233.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 158.94 230.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 154.94 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 154.94 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 154.94 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f9dbf51b-fb65-413e-abea-ede1ab52a908")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR034")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 200.66 220.98 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bb212639-5970-4f43-a1b3-c56245a4c4e9")
+		(property "Reference" "D7"
+			(at 206 206 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 206 209 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 200.66 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 200.66 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 200.66 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Note" "WS2812B-style pinout; verify"
+			(at 200.66 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8560bd34-38db-4e34-9d01-9f9ef750c4a5")
+		)
+		(pin "2"
+			(uuid "d69323f2-1695-4d5d-97f4-63e8f4aef21f")
+		)
+		(pin "3"
+			(uuid "0fdd02c5-9bd4-4568-9fed-6c99aee53b5e")
+		)
+		(pin "4"
+			(uuid "cfa5979d-6848-4d61-8666-cda90af0242e")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 200.66 208.28 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "a863c58d-2fe4-430d-b322-ea0cc8285442")
+		(property "Reference" "#PWR035"
+			(at 202.16 204.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 204.66 209.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 208.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 200.66 208.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 200.66 208.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "39ac713f-f3c3-4ff7-98c8-538ea711656b")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR035")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 200.66 233.68 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "99133912-6996-4e52-8f6a-be8eec05ad06")
+		(property "Reference" "#PWR036"
+			(at 202.16 237.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 204.66 234.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 200.66 233.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 200.66 233.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 200.66 233.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fc884486-42ff-4d31-a678-235fe185ccfe")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR036")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 226.06 220.98 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "76e065ba-3cb8-428c-95d3-21d40318391a")
+		(property "Reference" "C9"
+			(at 230.06 218.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 230.06 221.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 226.06 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 226.06 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "754e8403-c120-427b-bb71-bbd09344cadf")
+		)
+		(pin "2"
+			(uuid "d373d179-c577-4a04-886e-e937ee038a69")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 226.06 212.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "51087a40-7b9e-4029-9535-62d8cfb24eaf")
+		(property "Reference" "#PWR037"
+			(at 227.56 208.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 230.06 213.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 226.06 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6169eba4-158f-4333-b20c-6db90ca60686")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR037")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 226.06 229.87 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "6cc4ac85-2cca-4dcf-9a58-b63de0009a54")
+		(property "Reference" "#PWR038"
+			(at 227.56 233.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 230.06 230.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 226.06 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 226.06 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "efbb5d43-0d42-4a34-abca-f1a1b779e19d")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR038")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B")
+		(at 269.24 220.98 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5bccf9a8-346b-4257-a5a1-aa1e96fd41dc")
+		(property "Reference" "D8"
+			(at 276 206 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "WS2812B"
+			(at 276 209 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
+			(at 269.24 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 269.24 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 269.24 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Note" "WS2812B-style pinout; verify"
+			(at 269.24 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6c0be90e-92a2-4e5f-b459-58400553e258")
+		)
+		(pin "2"
+			(uuid "c7e35a00-d56c-47f2-ae0a-11d836358bd0")
+		)
+		(pin "3"
+			(uuid "e4a95c17-97d4-42cb-8af5-398b5d5a8ddd")
+		)
+		(pin "4"
+			(uuid "72a3a41f-3091-4e7f-bcf4-e53b7f619ed7")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 269.24 208.28 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "d308bdb0-94a6-4e01-87c3-891a51bd9f84")
+		(property "Reference" "#PWR039"
+			(at 270.74 204.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 273.24 209.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 269.24 208.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 269.24 208.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 269.24 208.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "36710773-53da-454d-8010-5c1537301ff9")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 269.24 233.68 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "9d9b90f4-a0b5-46e3-a341-55e746a27ed1")
+		(property "Reference" "#PWR040"
+			(at 270.74 237.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 273.24 234.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 269.24 233.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 269.24 233.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 269.24 233.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2660e744-0000-44e0-bbff-0c4b2bff22c3")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR040")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 294.64 220.98 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0eb8090c-41f0-49e7-8e8a-f6bca54743f6")
+		(property "Reference" "C10"
+			(at 298.64 218.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 298.64 221.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 294.64 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 294.64 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 294.64 220.98 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f62c9528-7599-4a75-b6b7-5b89728596f5")
+		)
+		(pin "2"
+			(uuid "0146c796-8611-47c7-991e-043bf1b031f4")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 294.64 212.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "4f4dfccc-3caa-431d-9a65-df0deb034539")
+		(property "Reference" "#PWR041"
+			(at 296.14 208.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "+5V"
+			(at 298.64 213.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 294.64 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 294.64 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 294.64 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d30dc2e2-2e79-4fb4-8ccf-2bb7edcdae1c")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR041")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 294.64 229.87 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "2d1d3633-bfb8-4fce-9b41-a5ada6d9f7f1")
+		(property "Reference" "#PWR042"
+			(at 296.14 233.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 298.64 230.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 294.64 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 294.64 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 294.64 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "598763d6-1201-4ab7-a378-f6f21508c891")
+		)
+		(instances
+			(project "lumi-neopixel-strip"
+				(path "/66bb0ad0-c4aa-4250-8561-abba163a195f"
+					(reference "#PWR042")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

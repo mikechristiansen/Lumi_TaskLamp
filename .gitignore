@@ -1,0 +1,30 @@
+# OS / editor
+.DS_Store
+__pycache__/
+*.pyc
+
+# KiCad
+*.lck
+*-backups/
+fp-info-cache
+*.kicad_prl
+_autosave-*
+
+# ESPHome: never commit credentials or build output
+esphome/secrets.yaml
+esphome/.esphome/
+esphome/**/*.bin
+
+# Original vendor firmware dump: not ours to redistribute
+firmware-dump/
+
+# Vendor documents: link to them instead of copying (see docs/)
+reference/factsheets/
+reference/datasheets/*.pdf
+
+# Full-size phone originals (JPEGs with location data stripped are kept)
+photos/**/*.HEIC
+photos/**/*.heic
+
+# Development scaffolding with machine-specific paths
+hardware/kicad/tools/pcbwork/
