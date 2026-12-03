@@ -6,7 +6,9 @@ An open-source, ESPHome-powered replacement for the control electronics of the D
 
 > Unofficial and independent. This project is not made by, endorsed by or affiliated with The Daylight Company. Product names belong to their owners. You open and modify your lamp at your own risk, and mains and 24 V wiring should only be handled by someone who knows what they are doing.
 
-<!-- TODO: hero photo of the finished lamp, e.g. docs/images/hero.jpg -->
+[![The Daylight Lumi Task Lamp (image: The Daylight Company, linked from their site)](https://daylightcompany.com/cdn/shop/files/ZCLS7900.jpg?v=1791275684&width=1600)](https://daylightcompany.com/en-us/pages/lumi)
+
+*The lamp this board is designed for. Image from [The Daylight Company](https://daylightcompany.com/en-us/pages/lumi), linked rather than copied; it belongs to them and is not covered by this project's licences.*
 
 ![Control board, 3D render](docs/images/control-iso.png)
 
