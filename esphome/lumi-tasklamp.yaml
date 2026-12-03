@@ -1,4 +1,4 @@
-# Draft – GPIOs and light type must be finalised after teardown/layout.
+# Lumi Task Lamp control board (ESP32-C6). Pin assignments match hardware/kicad/lumi-control.
 substitutions:
   name: lumi-tasklamp
   friendly_name: Lumi Task Lamp

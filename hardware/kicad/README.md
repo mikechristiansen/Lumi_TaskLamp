@@ -1,67 +1,38 @@
-# KiCad projects (KiCad 10, files saved in 9.0 format)
+# KiCad projects
+
+KiCad 10 (files saved in the 9.0 format). Both boards are 2-layer and designed for hand assembly with solder paste and a hot plate.
 
 | Project | Purpose |
 |---|---|
-| `lumi-control/` | Main ESP32-C6 control board. Outline 95 x 35 mm, JLCPCB 2-layer, SMT single-sided. |
-| `lumi-neopixel-strip/` | Skinny (~8 x 100 mm) NeoPixel ambient strip that plugs onto the control board via 2.54 mm standoff headers, the stock LED PCB sitting between. Outline only so far. |
+| `lumi-control/` | ESP32-C6 control board: 24 V in, 5 V and 3.3 V rails, PT4115 LED driver, WS2812B data output, button, NTC, status LED. |
+| `lumi-neopixel-strip/` | 150 x 8 mm strip of 8 WS2812B pixels that plugs onto the control board's J3 header. |
 
-## What is already in `lumi-control.kicad_pcb`
-- **Edge.Cuts:** 95 x 35 mm rectangle, origin (0,0) = top-left. This is a *placeholder* – redraw/round it as you like (keep within the case, see `docs/case-envelope.md`).
-- **Mounting holes H1/H2:** at (31.5, 24) and (63.5, 24) – 32 mm centres, midpoint x = 47.5 (board centred horizontally). Hole size 3.2 mm is a placeholder: measure the case bosses/screw.
-- **Hole axis** at y = 24 mm → 24 mm to the top edge (low-profile side), 11 mm to the bottom edge (tall-parts side, 11.8 mm limit to the lower rib outside the notch).
-- **K1 button** centre reference at (47.5, 21): 3 mm off the hole axis toward the top (button side) edge. Add the tact switch footprint here.
-- **Dwgs.User:** dashed rectangle = approximate case rib pocket (97 x 36 mm, ±2 mm); vertical lines = 48 mm notch in the lower rib (cable channel below).
-- **Cmts.User:** hole axis, K1 marker, notes. These layers are not fabricated.
+Order files are in [`jlcpcb/`](jlcpcb/), the bill of materials in [`../bom/`](../bom/) and [`../../docs/bom.md`](../../docs/bom.md), and a PDF of the schematic in [`../../docs/`](../../docs/). Design background is in [`../../docs/design-notes.md`](../../docs/design-notes.md).
 
-## Orientation caveats
-- **Bottom edge (y = 35, the lower-rib / cable-channel side) has the most height** → put the tall parts here (inductor, electrolytics, header stack). Top edge (button-offset side, toward the screw-boss rail) is low-profile only. This matches where the stock board put its tall parts.
-- The case photo is probably a view of the PCB's *bottom* if the components face the floor/plunger, i.e. KiCad's top view is probably mirrored left-right versus the photo. Confirm the 24 V / LED wire ends before placing connectors.
+## Control board (`lumi-control`)
+- **Blocks:** 24 V input (F1 PTC, D1 TVS, C1/C2) to an AP63205 5 V buck to a 3.3 V LDO. A PT4115 drives the stock LED board (R1 0.18 ohm, about 0.55 A) with PWM dimming on GPIO6. A 74AHCT1G125 level-shifts the pixel data (GPIO7) to the 5 V strip header J3. The ESP32-C6-WROOM-1-N4 has the button K1 (SW3), an NTC (TH1), a status LED (D3), a 24 V monitor divider and a UART header J4 for flashing.
+- **Headers:** J1 24 V in (pin 1 = +24 V), J2 LED out (pin 1 = LED+), J3 pixel strip (5V, GND, DIN, GND, 5V; on the back layer), J4 flashing (GND, TX, RX, EN, BOOT, 3V3). J5 (7-pin expansion: 3V3, SDA, SCL, GND, 5V, IO10, IO11) is not fitted. SW1 (EN) and SW2 (BOOT) are optional.
+- **Layout:** the antenna end of the module overhangs the left board edge. Tall parts (L1, L2, C3) sit on the bottom (high) edge, and the top edge near the button is low-profile. The board fits a 95 x 35 mm envelope plus the J3 tab. See [`../../docs/original-lamp.md`](../../docs/original-lamp.md) for the case measurements.
+- **Checks:** ERC is clean and DRC has no errors. The remaining DRC items are silkscreen warnings.
+- **3D models:** the ESP32 module model is in `libs/3rdparty/`. U5 and the unfitted headers are marked do-not-populate, so they don't show in 3D renders unless you turn that off.
 
-## Rules
-`min_track_width` 0.127, `min_clearance` 0.127, `min_via` 0.6 / drill 0.3, copper-edge clearance 0.3 mm (JLCPCB 2-layer limits, conservative values still to be verified at order time).
+### GPIO map
+DIM_PWM = GPIO6, pixel data = GPIO7, NTC = GPIO1, K1 = GPIO2, status LED = GPIO3, 24 V monitor = GPIO0, UART = GPIO16/17, BOOT = GPIO9, GPIO8 pulled up, I2C = GPIO22/23, expansion IO10/IO11, USB D-/D+ test pads = GPIO12/13 (back side).
 
-## Next steps
-1. Draw/refine the board outline in KiCad PCB Editor.
-2. Schematic: power (24 V → 5 V → 3.3 V), ESP32-C6-WROOM-1, LED driver + dim control, K1, NeoPixel header, UART programming pads, NTC.
-3. Fix parts (check LCSC/JLC stock): see `docs/replacement-plan.md`.
-4. Header stack for the NeoPixel strip: 2.54 mm headers need height ≥ LED-board thickness + tallest component, so the strip clears the stock LED PCB.
+### Libraries
+`libs/Espressif.kicad_sym` and `libs/Espressif.pretty` are Espressif's ESP32-C6-WROOM-1 symbol and footprint (CC BY-SA 4.0, see `libs/Espressif-LICENSE.md`). `libs/Lumi.kicad_sym` holds a hand-made PT4115 symbol (SOT-89-5: 1 SW, 2 GND, 3 DIM, 4 CSN, 5 VIN). `libs/3rdparty/stand-in/` has simple 3D stand-ins for the fuse, inductor and tact switch.
 
-## Schematic v0.1 (`lumi-control/lumi-control.kicad_sch`)
-Generated by `tools/gen_sch.py` (re-running overwrites the file – once you start editing in KiCad, stop using the script). ERC: 0 violations. PDF copy: `docs/schematic-lumi-control-v0.1.pdf`.
+### Design rules
+Minimum track and clearance 0.127 mm, via 0.6 mm with a 0.3 mm drill, copper-to-edge 0.3 mm (typical 2-layer fab limits).
 
-Blocks: 24 V input (PTC, TVS, caps) → AP63205 5 V buck → AP2112K 3.3 V → PT4115 LED driver (Rs, SS34 freewheel to VIN, 47 µH, LED out) → SN74AHCT1G125 + 330 Ω to the 1x5 NeoPixel header (5V-GND-DIN-GND-5V) → ESP32-C6-WROOM-1-N4 with EN/BOOT/RESET, IO8 pull-up, K1, NTC, status LED, UART and optional 7-pin expansion header, 24 V monitor divider and USB test pads.
+## LED strip (`lumi-neopixel-strip`)
+- 150 x 8 mm, 2 mm rounded corners. 8 x WS2812B (5050), 4 each side of a centre header, at an even 17.8 mm pitch with the outermost pixels at the board edges.
+- Header J1 (5V, GND, DIN, GND, 5V) at the centre. Two 22 uF 0805 bulk caps (C1, C2) beneath it, and one 100 nF 0805 (C3 to C10) beside each pixel.
+- +5V pour on the front, GND pour on the back, with GND pads dropping through vias.
+- Data runs from the header DIN to D1 (right end) along the back, D1 to D4, across the middle, then D5 to D8 on the left. D8 DOUT is unused.
+- Power: 8 pixels at up to about 60 mA is about 0.5 A at 5 V.
+- WS2812B pinout: 1 VDD, 2 DOUT, 3 VSS, 4 DIN. The chamfered corner is pin 1.
 
-**Libraries:** `libs/Espressif.kicad_sym` + `libs/Espressif.pretty` are Espressif's official ESP32-C6-WROOM-1 symbol/footprint (CC-BY-SA 4.0, see `libs/Espressif-LICENSE.md`); `libs/Lumi.kicad_sym` holds a hand-made PT4115 symbol (SOT-89-5 pinout from the datasheet: 1 SW, 2 GND, 3 DIM, 4 CSN, 5 VIN – verify against the exact vendor datasheet).
-
-**GPIO map (as drawn):** DIM_PWM = GPIO6, NEOPIX = GPIO7, NTC = GPIO1, K1 = GPIO2, status LED = GPIO3, UART = GPIO16/17, BOOT = GPIO9, GPIO8 pulled up, I2C = GPIO22/23, VIN_MON (24 V divider) = GPIO0, expansion IO10/IO11 (e.g. UART1 for an LD2410C), USB D-/D+ test pads = GPIO12/13 (back side).
-
-**J5 expansion header (DNP, 1x7):** 3V3, SDA, SCL, GND, 5V, IO10, IO11. Suggested modules: VEML7700/BH1750 (ambient light), SHT4x/AHT20, LD2410C mmWave presence (5 V + IO10/IO11), INA219/INA226.
-
-**PT4115 wiring used:** VIN → Rs → CSN = LED+; LED- → 47 µH → SW; SS34 anode at SW, cathode at VIN. Check this against the vendor datasheet application circuit before ordering.
-
-### Known open items in v0.1
-- TVS value (SMBJ26A placeholder) vs AP63205 absolute-max Vin; use a unidirectional part.
-- AP63205 inductor/caps are placeholders – size from its datasheet.
-- K1 footprint is a placeholder (B3U-1000P); match the stock 3 mm-high tact switch.
-- Rs 0.18 Ω and 47 µH/SS34 need LCSC numbers; many passives still need JLC part picks.
-- Footprints are placeholders for connectors (2.54 mm headers); no PCB layout/netlist update done yet.
-- GPIO8 pull-up is for download mode; ESPHome/ESP-IDF boot behaviour with strapping pins still to be checked.
-
-## PCB v0.1 (`lumi-control/lumi-control.kicad_pcb`)
-Originally populated by `tools/archive/gen_pcb.py` (now archived: the PCB is hand-laid-out and routed, and re-running it would overwrite that; its relative paths also assume it lives in `tools/`) (run with KiCad's bundled Python: `/Applications/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/Current/bin/python3 tools/gen_pcb.py`). It builds from `tools/board_template.kicad_pcb` (outline, mounting holes, reference drawings), pulls all 45 footprints + nets from the schematic, links them to the schematic symbols and does a first-pass placement. **Once you hand-edit the PCB, stop re-running it and use Tools → Update PCB from Schematic (F8) instead.**
-
-- ESP32-C6 module: antenna end flush with the left board edge (antenna keep-out zone comes from Espressif's footprint); keep that corner free of copper/parts.
-- Mounting holes H1/H2 and K1 (SW3) at their fixed positions; UART/I2C headers along the top edge; NeoPixel header J3 on the right edge; J1 (24 V) and J2 (LED) on the bottom edge.
-- Tall parts (L1 5 V inductor, L2 LED inductor, C3 electrolytic, D1 TVS, F1 fuse) are packed toward the bottom (high) edge.
-- DRC: no routing yet (107 unrouted connections expected); remaining warnings are silkscreen overlaps, which are cosmetic.
-- Orientation assumptions (which short edge the wires enter, KiCad top view possibly mirrored vs the case photo) are still unconfirmed; J1/J2/J3 positions are placeholders.
-- J4/J5 are tall through-hole headers on the low-profile (top) edge – leave unfitted or swap for pads/SMD.
-
-## NeoPixel strip v0.1 (lumi-neopixel-strip)
-- 150 x 8 mm, 2 mm rounded corners, 2-layer, hand-assembled. **8 x WS2812B 5050** (swapped from SK6812 RGBW), 4 each side of a centre header; outermost pixels at the board edges, even 17.8 mm pitch (9 slots, header in the centre one).
-- Header J1 1x5 (5V-GND-DIN-GND-5V) at the centre (y = 2 mm); two 22 uF 0805 bulk caps (C1, C2) on the front beneath it; one 100 nF 0805 (C3-C10) on the front in the gap beside each pixel. Nothing on the back but copper.
-- Pours: +5V on F.Cu, GND on B.Cu (0.25 mm clearance); GND pads drop to the back through vias.
-- Data: header DIN -> D1 (right end) on the back along the top edge; chain runs right -> left (D1..D4), hops across the middle on the back, then D5..D8 on the left. D8 DOUT unused.
-- Power: 8 pixels x ~80 mA = 0.65 A (3.2 W) worst case. ESPHome `neopixel_count` should be 8 (update yaml).
-- **Verify pixel pinout:** assumed WS2812B-style (1 VDD, 2 DOUT, 3 VSS, 4 DIN) - check the datasheet of the part you buy.
-- Routed (0 unconnected, DRC clean apart from silkscreen warnings). `tools/gen_strip_sch.py` + `tools/gen_strip_pcb.py` regenerate everything including routing and overwrite hand edits.
+## Other folders
+- `tools/`: scripts for the STL exports (`regen_control_stl.sh`, `stl_union.py`).
+- `tools/archive/`: the generator scripts that made the first draft. Do not run them over the current boards, see the note in that folder.

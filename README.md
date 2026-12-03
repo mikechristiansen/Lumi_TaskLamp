@@ -45,7 +45,8 @@ The full schematic is in [docs/schematic-lumi-control-v0.2.pdf](docs/schematic-l
 | `hardware/kicad/jlcpcb/` | Ready-to-order gerbers, BOM and placement files |
 | `hardware/bom/` | Bill of materials as CSV (also in `docs/bom.md`) |
 | `esphome/` | Firmware: `lumi-tasklamp.yaml` plus a secrets template |
-| `docs/` | Assembly guide, teardown, design notes |
+| `docs/` | Assembly guide, bill of materials, design notes, original-lamp and case-fit notes, renders |
+| `photos/` | Teardown photos of the original lamp (location data removed) |
 | `mechanical/` | STL models of the boards for case fit checks |
 
 ## Build it

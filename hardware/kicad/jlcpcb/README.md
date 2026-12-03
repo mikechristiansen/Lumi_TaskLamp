@@ -1,12 +1,14 @@
-# JLCPCB order files (regenerated 2026-12-03 from the v0.2 PCB (SW1/SW2 moved); the original v0.1 boards were ordered from the 2026-11-17 files)
+# JLCPCB order files
+
+Generated from the v0.2 PCBs on 2026-12-03.
 
 | Board | Upload | Options |
 |---|---|---|
-| Control (`control/`) | `lumi-control-gerbers.zip` + `lumi-control-bom.csv` + `lumi-control-cpl.csv` | 2 layers, 1.6 mm, **SMT assembly, top side only** |
-| NeoPixel strip (`strip/`) | `lumi-neopixel-strip-gerbers.zip` | 2 layers, 1.6 mm, no assembly (hand soldered) |
+| Control (`control/`) | `lumi-control-gerbers.zip` for bare boards. Add `lumi-control-bom.csv` and `lumi-control-cpl.csv` only if you want JLCPCB to assemble the SMD parts. | 2 layers, 1.6 mm, SMT on the top side only |
+| LED strip (`strip/`) | `lumi-neopixel-strip-gerbers.zip` | 2 layers, 1.6 mm, no assembly (hand soldered) |
 
-Not assembled by JLC (hand solder): **U5 ESP32-C6-WROOM-1-N4 (DNF, buy from Digikey)**, J1-J5 headers, TP1/TP2 pads, C11 (DNP), J5 (DNP). Mouse-bite/V-score: none needed.
+The prototype was assembled by hand from bare boards. The BOM and placement files here have not been used for an assembled order, so before paying for assembly:
+- Check part rotations in JLCPCB's 3D viewer. The placement file uses KiCad's own rotations, and modules and small ICs usually need corrections.
+- Check stock and class (basic or extended) for each LCSC number, and confirm the inductor heights against the footprints.
 
-Check in JLC's DFM/3D viewer before paying:
-- **Part rotations** in the CPL are KiCad's own; JLC usually needs corrections for U5 (ESP32 module), U1-U4 (SOT-23/89/TSOT), SW1-SW3, D1-D3.
-- **Unconfirmed parts:** L2 SMNR6045-470MT (C135307) is 6x6x4.5 mm (footprint is 6.3x6.3x3 - check height/fit); L1 FNR4020 (C167828, 4x4x2 vs 1.8 footprint); U3 PT4115 UMW C347356; D1 SMBJ26A clamps 42.1 V - check AP63205 abs-max; stock/extended-part fees for all lines.
+Not assembled by JLCPCB (hand solder): U5 (ESP32-C6 module), headers J1 to J5, the USB test pads, C11 and J5 (not fitted). No V-score or mouse-bites are needed.
